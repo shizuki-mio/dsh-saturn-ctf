@@ -1,6 +1,6 @@
 {
   "name": "dsh-saturn-ctf",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "description": "DeepSeek Harness bundle: auto-dispatch CTF and pentest requests to the local Saturn runtime (ctf@1 mode) in a visible sidebar terminal and report results back into the session.",
   "type": "module",
   "main": "index.js",
@@ -51,10 +51,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nianmenyikuo/dsh-saturn-ctf.git"
+    "url": "git+https://github.com/shizuki-mio/dsh-saturn-ctf.git"
   },
-  "homepage": "https://github.com/nianmenyikuo/dsh-saturn-ctf#readme",
+  "homepage": "https://github.com/shizuki-mio/dsh-saturn-ctf#readme",
   "bugs": {
-    "url": "https://github.com/nianmenyikuo/dsh-saturn-ctf/issues"
+    "url": "https://github.com/shizuki-mio/dsh-saturn-ctf/issues"
   }
 }

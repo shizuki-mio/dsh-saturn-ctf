@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+
+- Update repository, homepage, bugs and LICENSE references after the GitHub
+  account rename to `shizuki-mio`.
+
 ## 0.3.3
 
 - Add a Simplified Chinese README (`README.zh-CN.md`); `README.md` stays English

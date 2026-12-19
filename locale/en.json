@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Saturn CTF dispatch",
+    "description": "Auto-dispatches CTF and pentest requests to the local Saturn runtime (ctf@1, Docker sandbox) and reports the result back into the session. Saturn runs in a visible sidebar terminal named \"Saturn CTF\" so you can watch progress live. Adds a Saturn entry to the sidebar where you can fill in the Saturn model provider API key (and test it), plus a saturn_ctf tool for explicit dispatch. Requires the Saturn CLI, the ctf@1 mode and its sandbox image."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Saturn CTF 派发",
+    "description": "命中 CTF 或渗透测试关键词时，自动把任务交给本机 Saturn 运行时（ctf@1，Docker 沙箱）执行，完成后把结果注入本会话回报；Saturn 在侧边栏的「Saturn CTF」可见终端里运行，方便实时查看进度；侧边栏新增「Saturn」入口，可在界面里填写 Saturn 模型服务的 API Key 并测试连接；另提供 saturn_ctf 工具用于手动派发。需要已安装 Saturn CLI、ctf@1 模式和沙箱镜像。"
+  }
+}

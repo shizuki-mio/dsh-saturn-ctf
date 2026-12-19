@@ -1,0 +1,20 @@
+# dsh-saturn-ctf bundle patch
+#
+# Inserts the Saturn CTF dispatcher row. It registers the `saturn_ctf` tool and
+# an `agent/pre-step` listener that forwards CTF / pentest requests to Saturn.
+# Saturn runs inside a visible sidebar terminal ("Saturn CTF") so progress can
+# be watched live; set visibleTerminal: false to fall back to an invisible
+# background child process.
+
+- insert:
+    - id: saturn-ctf
+      name: 'dsh-saturn-ctf'
+      config:
+        mode: ctf@1
+        permissionMode: full
+        timeoutMs: 900000
+        autoTrigger: true
+        includeSubagents: false
+        saturnBin: ''
+        extraKeywords: []
+        visibleTerminal: true

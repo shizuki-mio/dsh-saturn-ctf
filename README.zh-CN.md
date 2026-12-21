@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-一个 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）插件包，把 CTF / 渗透测试请求转发给本机运行在 Docker 沙箱里的 [Saturn](https://github.com/Saturn-Universe/Saturn) 运行时（`ctf@1` 模式）。如果可选的侧边栏可见终端可用，可以在里面实时看进度；否则任务在后台运行，结果照常回报。
+一个 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（DSH）插件包，把 CTF / 渗透测试请求转发给本机运行在 Docker 沙箱里的 [Saturn](https://github.com/Saturn-Universe/Saturn) 运行时（`ctf@1` 模式）。侧边栏可见终端，可以在里面实时看进度；如果没有侧边终端，任务在后台运行，结果照常回报。
 
 > 与 Saturn 项目及其作者无关，也未获其赞助或背书。这是一个独立集成，只把 `saturn` CLI 当作外部程序调用。
 

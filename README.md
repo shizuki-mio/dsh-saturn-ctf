@@ -39,6 +39,12 @@ A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) bund
 
 ## Installation
 
+```bash
+dsh plugin --profile web add dsh-saturn-ctf
+```
+
+Or install from source on GitHub: `dsh plugin --profile web add github:shizuki-mio/dsh-saturn-ctf`.
+
 1. Clone this repository somewhere permanent (the bundle is installed as a link).
 2. In DSH, open **Plugins** → **Add plugin** and pick the cloned directory, or use the `plugin_manager` tool with `action: "install_bundle"` and the absolute directory as `target`.
 3. Send a message containing a CTF / pentest keyword, or call the `saturn_ctf` tool directly.
@@ -159,3 +165,5 @@ Example terminal output:
 - This plugin is licensed under the **MIT License** — see [LICENSE](LICENSE).
 - It does **not** include, copy, or link Saturn source code. It only invokes the installed `saturn` CLI as an external program and parses its JSON output, so Saturn's AGPL-3.0-only license does not extend to this plugin's code.
 - Saturn itself is a separate project by mick0960, licensed under AGPL-3.0-only for its core runtime (its plugin SDK is Apache-2.0). See the [Saturn repository](https://github.com/Saturn-Universe/Saturn) for its license, `NOTICE`, and commercial licensing terms. "Saturn" is used here only to factually refer to that project.
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information on that site.

@@ -39,6 +39,12 @@
 
 ## 安装
 
+```bash
+dsh plugin --profile web add dsh-saturn-ctf
+```
+
+也可以从 GitHub 源码安装：`dsh plugin --profile web add github:shizuki-mio/dsh-saturn-ctf`。
+
 1. 把仓库克隆到一个固定位置（bundle 以链接方式安装）。
 2. 在 DSH 里打开 **插件** → **添加插件** 并选择克隆下来的目录，或者用 `plugin_manager` 工具，`action: "install_bundle"`，`target` 填该目录的绝对路径。
 3. 发送一条含 CTF / 渗透测试关键词的消息，或直接调用 `saturn_ctf` 工具。
@@ -159,3 +165,5 @@ saturn provider add deepseek \
 - 本插件采用 **MIT 许可证** —— 见 [LICENSE](LICENSE)。
 - 本插件**不包含、不复制、也不链接** Saturn 的源代码。它只把已安装的 `saturn` CLI 当作外部程序调用并解析其 JSON 输出，因此 Saturn 的 AGPL-3.0-only 许可证不延伸到本插件代码。
 - Saturn 本身是 mick0960 的独立项目，其核心运行时采用 AGPL-3.0-only（插件 SDK 为 Apache-2.0）。许可证、`NOTICE` 和商业授权条款见 [Saturn 仓库](https://github.com/Saturn-Universe/Saturn)。这里提到「Saturn」只是对该项目的事实性指称。
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
